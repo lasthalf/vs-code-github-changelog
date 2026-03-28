@@ -1,3 +1,8 @@
 name = "claude-code-vscode-changelog"
 main = "src/worker.js"
 compatibility_date = "2024-01-01"
+workers_dev = true
+
+routes = [
+  { pattern = "vscode-changelog.lasthalf.net", custom_domain = true },
+]
