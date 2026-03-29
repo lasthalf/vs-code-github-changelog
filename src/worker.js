@@ -111,6 +111,11 @@ function renderHTML(sections, versionDates) {
     .date { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
     ul { padding-left: 1.5rem; }
     li { margin-bottom: 0.4rem; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #1a1a1a; color: #d4d0cb; }
+      h1 { border-bottom-color: #333; }
+      h2 { color: #c8c4be; }
+    }
   </style>
 </head>
 <body>
